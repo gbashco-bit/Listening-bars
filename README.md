@@ -1,6 +1,6 @@
 # Listening Bars of the World
 
-A single-page directory of verified listening bars and wine bars around the world — 265 venues across 43 cities and 24 countries, each with a verified address and a Google Maps link. Browse by city or filter by kind (listening bar, wine bar, wine & sake bar, sake bar, bar, bar/club, coffee).
+A single-page directory of verified listening bars and wine bars around the world — 265 venues across 43 cities and 24 countries, each with a verified address and a Google Maps link. Browse by city or filter by kind (listening bar, wine bar, wine & sake bar, sake bar, bar, bar/club, coffee) — or tap "Where should we go?" under the hero to shuffle a random pick from the currently filtered list.
 
 San Francisco (8 venues) and Los Angeles (12 new, 14 total) plus West Hollywood (1) were added Dec 3, 2026 from web research, anchored on Bar Part Time (SF) and Gold Line (LA). Established Today (7707 Melrose Ave, Los Angeles) was added Dec 3 after a follow-up check confirmed it is open — a vinyl listening café, coffee shop + record store with listening stations. Seattle (3 venues: Shibuya HiFi, Revolver Bar, Life On Mars) was added Dec 4, 2026.
 
