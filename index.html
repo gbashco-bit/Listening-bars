@@ -56,8 +56,10 @@
       .wordmark{
         margin:0;font-weight:400;letter-spacing:.01em;line-height:1.08;
         font-size:clamp(44px,10vw,84px);color:var(--text);
+        display:flex;align-items:center;justify-content:center;gap:.22em;flex-wrap:wrap;
       }
-      .wordmark-sub{margin:18px 0 0;font-size:15px;letter-spacing:.3em;color:var(--muted)}
+      .globe-icon{width:.78em;height:.78em;flex:none;color:var(--amber);margin-top:.06em}
+      .wordmark-sub{margin:18px 0 0;font-size:20px;font-style:italic;letter-spacing:.01em;color:var(--muted)}
       .rule{width:72px;height:2px;background:var(--vermilion);margin:28px auto 0}
       .lede{color:var(--muted);font-size:17px;line-height:1.7;max-width:580px;margin:28px auto 0}
       .stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:32px}
@@ -176,8 +178,8 @@
     <!-- ============ HERO ============ -->
     <header class="hero">
       <div class="hero-inner">
-        <h1 class="wordmark">Listening Bars</h1>
-        <p class="wordmark-sub">レコードバー · of the World</p>
+        <h1 class="wordmark"><span>Listening Bars</span><svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></h1>
+        <p class="wordmark-sub">where should we go?</p>
         <div class="rule" aria-hidden="true"></div>
         <p class="lede">Vinyl listening bars, wine bars and sake bars from your saved posts and maps — every spot with a verified address and a Google Maps link.</p>
         <div class="stats" aria-label="Collection totals">
