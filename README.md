@@ -1,8 +1,8 @@
 # Listening Bars of the World
 
-A single-page directory of verified listening bars and wine bars around the world — 214 venues across 40 cities and 24 countries, each with a verified address and a Google Maps link. Browse by city or filter by kind (listening bar, wine bar, wine & sake bar, sake bar, bar, bar/club).
+A single-page directory of verified listening bars and wine bars around the world — 240 venues across 40 cities and 24 countries, each with a verified address and a Google Maps link. Browse by city or filter by kind (listening bar, wine bar, wine & sake bar, sake bar, bar, bar/club, coffee).
 
-Built with Muse in the "Four Effects, Live" design system (liquid-glass cards, animated gradient hero, chrome liquid-metal wordmark). A single self-contained `index.html` with no external dependencies — open it in any browser, or serve it with any static host (GitHub Pages, Vercel, Netlify).
+Restyled Dec 3, 2026 to a relaxed Japanese vinyl listening bar (jazz kissaten) theme at Gabriel's request: warm dark wood, amber lamplight, cream washi-paper text, a muted vermilion accent, serif display type. The hero is Gabriel's own listening-bar photo, retro pixelated; a pixelated detail crop of the same photo runs as a full-width band further down the page, and a pixel-art black cat (Haruki Murakami motif) sits in the footer. All three images are embedded as data URIs — a single self-contained `index.html` with no external dependencies — open it in any browser, or serve it with any static host (GitHub Pages, Vercel, Netlify).
 
 ## Data
 
