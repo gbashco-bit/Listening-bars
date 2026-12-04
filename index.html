@@ -62,6 +62,25 @@
         font-size:clamp(44px,10vw,84px);color:var(--text);
         display:flex;align-items:center;justify-content:center;gap:.22em;flex-wrap:wrap;
       }
+      .wordmark > span{color:var(--text)}
+      @supports ((-webkit-background-clip:text) or (background-clip:text)){
+        .wordmark > span{
+          background-image:
+            radial-gradient(ellipse at 18% 48%,rgba(232,169,78,.92) 0%,rgba(232,169,78,0) 48%),
+            radial-gradient(ellipse at 82% 52%,rgba(240,133,77,.48) 0%,rgba(240,133,77,0) 46%),
+            linear-gradient(105deg,#f3e9d7 0%,#e8a94e 32%,#f6dba9 52%,#e8a94e 72%,#f3e9d7 100%);
+          background-size:180% 180%,180% 180%,220% 220%;
+          background-position:0% 50%,100% 50%,0% 50%;
+          -webkit-background-clip:text;background-clip:text;
+          -webkit-text-fill-color:transparent;
+          animation:wordmark-shader 14s ease-in-out infinite alternate;
+          filter:drop-shadow(0 2px 10px rgba(232,169,78,.16));
+        }
+      }
+      @keyframes wordmark-shader{
+        from{background-position:0% 50%,100% 50%,0% 50%}
+        to{background-position:100% 50%,0% 50%,100% 50%}
+      }
       .globe-icon{width:.78em;height:.78em;flex:none;color:var(--amber);margin-top:.06em}
       .wordmark-sub{margin:18px 0 0;font-size:20px;font-style:italic;letter-spacing:.01em;color:var(--muted)}
       .rule{width:72px;height:2px;background:var(--vermilion);margin:28px auto 0}
@@ -174,6 +193,7 @@
 
       @media (prefers-reduced-motion: reduce){
         html{scroll-behavior:auto}
+        .wordmark > span{animation:none;background-position:50% 50%,50% 50%,50% 50%}
       }
 
     </style>
